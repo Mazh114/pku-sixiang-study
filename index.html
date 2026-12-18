@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大学生思想文化素养 · 思考题与知识点</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      },
+      chtml: { displayAlign: 'left', displayIndent: '0' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <div class="column-tag">思想文化素养</div>
+      <h1>大学生思想文化素养</h1>
+      <p class="subtitle">周四 7-8 节课堂实录 · 熊校良 / 贾方健 · 每个思考题配原视频截图 · 2026 秋</p>
+      <div class="progress-box">
+        <div class="progress-label">
+          <span>总进度</span>
+          <span id="overall-text">0 / 0</span>
+        </div>
+        <div class="bar"><i id="overall-bar" style="width:0%"></i></div>
+        <p class="tip">按「老师 → 讲课日期 → 小节」三级展开；列表上只显示题目，点击卡片展开原视频截图与需要记忆的知识点；「打卡」保存在浏览器本地（localStorage）。</p>
+      </div>
+    </div>
+  </header>
+  <main id="app" class="wrap"></main>
+  <footer class="site-foot">
+    <div class="wrap">大学生思想文化素养（课堂实录）思考题与知识点 · 截图来自原视频（每分钟一张）· 公式由 MathJax 渲染</div>
+  </footer>
+  <script src="data.js"></script>
+  <script src="sixiang.js"></script>
+</body>
+</html>

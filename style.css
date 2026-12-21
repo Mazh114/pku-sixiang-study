@@ -294,6 +294,25 @@ body {
 .tag-讨论 { color: #2e6b3e; border-color: #cfe3d4; background: #f2f9f4; }
 .tag-事务 { color: #6b6b70; border-color: #ddd8d5; background: #f5f3f1; }
 
+/* ---------- 军事理论思考题背诵册（military.html） ---------- */
+.tag-概念 { color: #1d5c8f; border-color: #c9dcec; background: #f2f8fc; }
+.tag-简答 { color: #2e6b3e; border-color: #cfe3d4; background: #f2f9f4; }
+.tag-论述 { color: #6b3a8a; border-color: #ddc9ec; background: #f8f2fc; }
+.tag-时间 { color: #8a5a00; border-color: #ecd9b0; background: #fdf8ee; }
+.tag-引述 { color: #94070a; border-color: #eccfcb; background: #fdf6f5; }
+.star { flex: none; color: #d18b00; font-size: 15px; line-height: 1; }
+.lecture .ltitle .trange { font-size: 12.5px; font-weight: 600; color: var(--red); margin-left: 6px; }
+.tipbox {
+  margin: 8px 0;
+  padding: 7px 12px;
+  background: #fdf9f3;
+  border: 1px solid #f0e3cf;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #5d5347;
+}
+.tipbox .tip-label { color: #a06a00; margin-right: 6px; }
+
 .frame-caption {
   font-size: 12.5px;
   color: var(--ink-soft);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build_data.py — 解析 draft4_<key>.md（大学生思想文化素养 22 讲：熊校良 13 + 贾方健 9）
+"""build_data.py — 解析 draft4_<key>.md（大学生思想文化素养 25 讲：熊校良 15 + 贾方健 10）
 key 形如 20261210_xiong。输出 data.js（SIXIANG：老师 -> 讲 -> 小节卡片），
 并把草稿「帧号」行引用的 f_NNNN.jpg 复制到 images/<key>/。
 """
@@ -9,8 +9,8 @@ ROOT = "/Users/mzh24/agent/ali/课程学习/大学生思想文化素养课堂实
 SITE = "/Users/mzh24/agent/ali/课程学习/大学生思想文化素养网页"
 
 TEACHERS = [
-    dict(suffix="xiong", id="xiong", title="熊校良 老师", note="周四 7-8 节 · 13 讲"),
-    dict(suffix="jia", id="jia", title="贾方健 老师", note="周四 7-8 节 · 9 讲"),
+    dict(suffix="xiong", id="xiong", title="熊校良 老师", note="周四 7-8 节 · 15 讲"),
+    dict(suffix="jia", id="jia", title="贾方健 老师", note="周四 7-8 节 · 10 讲"),
 ]
 
 TAG_RULES = [
